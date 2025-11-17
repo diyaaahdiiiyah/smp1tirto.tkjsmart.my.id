@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Resmi SMPN 1 TIRTO</title>
+    <!-- Memuat Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Memuat Google Font (Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Menggunakan font Inter sebagai default */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-orange-50 text-gray-800">
+
+    <!-- HEADER DAN NAVIGASI -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logo dan Nama Sekolah (Pojok Kiri Atas) -->
+            <a href="#home" class="flex items-center space-x-3">
+                <!-- Logo diganti dengan file yang diupload -->
+                <img src="logo.png" alt="Logo SMPN 1 TIRTO" class="h-12 w-auto"> <!-- Dihapus rounded-full & object-cover agar logo utuh -->
+                <span class="text-xl font-bold text-orange-600">SMPN 1 TIRTO</span>
+            </a>
+
+            <!-- Navigasi Desktop (Disembunyikan di HP) -->
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="#sejarah" class="text-gray-600 hover:text-orange-500 transition duration-300">Sejarah</a>
+                <a href="#visimisi" class="text-gray-600 hover:text-orange-500 transition duration-300">Visi Misi</a>
+                <a href="#guru" class="text-gray-600 hover:text-orange-500 transition duration-300">Data Guru</a>
+                <a href="#akademik" class="text-gray-600 hover:text-orange-500 transition duration-300">Akademik</a>
+                <a href="#prestasi" class="text-gray-600 hover:text-orange-500 transition duration-300">Prestasi</a>
+                <a href="#ekstra" class="text-gray-600 hover:text-orange-500 transition duration-300">Ekstrakurikuler</a>
+                <a href="#kegiatan" class="text-gray-600 hover:text-orange-500 transition duration-300">Kegiatan</a>
+                <a href="#kontak" class="text-gray-600 hover:text-orange-500 transition duration-300">Kontak</a>
+                <a href="#pendaftaran" class="bg-orange-500 text-white px-5 py-2 rounded-full font-semibold hover:bg-orange-600 transition duration-300 shadow-lg">Pendaftaran</a>
+            </div>
+
+            <!-- Tombol Menu Mobile (Hanya tampil di HP) -->
+            <button class="md:hidden text-orange-600">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </nav>
+        <!-- Disarankan: Tambahkan menu mobile dropdown di sini dengan JavaScript -->
+    </header>
+
+    <!-- KONTEN UTAMA -->
+    <main>
+
+        <!-- Bagian Home/Hero -->
+        <section id="home" class="relative bg-orange-100 h-[300px] md:h-[450px] flex items-center justify-center text-center">
+            <!-- Placeholder Gambar Latar Belakang Sekolah -->
+            <img src="muka.png" alt="Gedung Sekolah SMPN 1 TIRTO" class="w-full h-full object-cover absolute inset-0 opacity-40">
+            <div class="relative z-10 p-6">
+                <h1 class="text-3xl md:text-5xl font-bold text-orange-800 mb-4">Selamat Datang di SMPN 1 TIRTO</h1>
+                <p class="text-lg md:text-xl text-orange-700 max-w-2xl mx-auto">“Menjadi sekolah unggul berdasarkan imtaq dan iptek serta berbudaya lingkungan”</p>
+            </div>
+        </section>
+
+        <!-- Sejarah -->
+        <section id="sejarah" class="py-16 md:py-24 px-6">
+            <div class="container mx-auto max-w-4xl text-center">
+                <h2 class="text-3xl font-bold text-orange-700 mb-6">Sejarah SMPN 1 TIRTO</h2>
+                <div class="text-lg text-gray-700 leading-relaxed text-left space-y-4">
+                    <p>
+                        Sekolah Menengah Pertama (SMP) ini berdiri pada tanggal 15 Desember 1983, yang diresmikan oleh Menteri pendidikan kala itu yaitu Prof. Dr. Nugroho Notosantoso.
+                    </p>
+                    <p>
+                        Sekolah ini terletak di Jl. Raya Pacar Gg. Abdurrahman No. 4184 Pacar barat, Kec. Tirto, Kabupaten Pekalongan, Jawa Tengah 51151, yang memungkinkan akses ke sekolah sangat mudah baik bagi para siswa maupun orangtua siswa serta pelaku pendidikan lainnya.
+                    </p>
+                    <p>
+                        Dengan luas tanah 20.000 M², SMPN 1 Tirto memiliki gedung utama satu lantai dgn ruang lab IPA & LAB Komputer, perpustakaan, lapangan upacara, lapangan basket dan mushola. Dulunya SMPN 1 Tirto belum didirikan gedung, sebagian siswa mengikuti kegiatan belajar mengajar (KBM) di SMPN 1 Wiradesa. KBM dilaksanakan sepulang siswa SMPN 1 Wiradesa.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Visi Misi -->
+        <section id="visimisi" class="py-16 md:py-24 px-6 bg-orange-100">
+            <div class="container mx-auto max-w-5xl">
+                <h2 class="text-3xl font-bold text-orange-700 mb-12 text-center">Visi & Misi</h2>
+                <div class="grid md:grid-cols-1 gap-10">
+                    <!-- Visi -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg border-l-4 border-orange-500">
+                        <h3 class="text-2xl font-semibold text-orange-600 mb-4">Visi</h3>
+                        <p class="text-lg text-gray-700">
+                            “Menjadi sekolah unggul berdasarkan imtaq dan iptek serta berbudaya lingkungan”
+                        </p>
+                    </div>
+                    <!-- Misi -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg border-l-4 border-orange-500">
+                        <h3 class="text-2xl font-semibold text-orange-600 mb-4">Misi</h3>
+                        <ol class="list-decimal list-inside text-gray-700 space-y-2">
+                            <li>Menumbuhkembangkan penghayatan & pengalaman nilai-nilai agama.</li>
+                            <li>Menumbuhkembangkan sikap disiplin, jujur bertutur dan bertindak.</li>
+                            <li>Menumbuhkembangkan semangat kompetitif dan nasionalis untuk berprestasi dalam prestasi akademik maupun non akademik.</li>
+                            <li>Melaksanakan pembelajaran dan bimbingan serta dorongan belajar secara efektif dan efisien sehingga peserta didik berkembang optimal serta sesuai dgn potensinya.</li>
+                            <li>Melaksanakan penilaian pembelajaran berbasis android kontekstual, sbg implementasi hasil inovasi sekolah pada bidang penilaian pembelajaran.</li>
+                            <li>Melaksanakan paperless sbgmi bentuk pencegahan kerusakan dan penyelamatan lingkungan.</li>
+                            <li>Menciptakan lingkungan bljr yg kondusif berwawasan lingkungan hijau, bersih, dan nyaman.</li>
+                            <li>Mewujudkan peserta didik yg bertanggung jawab dlm upaya pelestarian dan pengelolaan lingkungan hidup.</li>
+                            <li>Mewujudkan peserta didik yg bertanggung jwb dlm upaya pencegahan terjadinya pencemaran lingkungan hidup.</li>
+                            <li>Mewujudkan peserta didik yg tanggap dan peduli dalam upaya mengatasi kerusakan lingkungan hidup.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Data Guru -->
+        <section id="guru" class="py-16 md:py-24 px-6">
+            <div class="container mx-auto max-w-4xl">
+                <h2 class="text-3xl font-bold text-orange-700 mb-12 text-center">Data Guru & Karyawan</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                    <!-- Data Guru -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg border-l-4 border-orange-500">
+                        <h3 class="text-2xl font-semibold text-orange-600 mb-6">Data Guru</h3>
+                        <ol class="list-decimal list-inside text-gray-700 space-y-3 text-lg">
+                            <li>NURUL QOMARIYAH, S.PD., M.A.P (Kepala Sekolah)</li>
+                            <li>AGUS SUPRAPTO S.PD</li>
+                            <li>ARNIS DWIYOGAWATI, S.PD</li>
+                            <li>HERA KUSU MAWARDANI, S.PD</li>
+                            <li>ZUMRONAH, S.PD</li>
+                        </ol>
+                    </div>
+                    
+                    <!-- Data Karyawan -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg border-l-4 border-orange-500">
+                        <h3 class="text-2xl font-semibold text-orange-600 mb-6">Data Karyawan</h3>
+                        <ol class="list-decimal list-inside text-gray-700 space-y-3 text-lg">
+                            <li>AKHMAD SYAFI'I, A.Md</li>
+                            <li>TANTO</li>
+                            <li>NUR ANISAH</li>
+                            <li>SUGENG WARTONO</li>
+                            <li>ABDUL AZIS</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Akademik -->
+        <section id="akademik" class="py-16 md:py-24 px-6 bg-orange-100">
+            <div class="container mx-auto max-w-5xl">
+                <h2 class="text-3xl font-bold text-orange-700 mb-12 text-center">Akademik</h2>
+                <div class="bg-white p-8 md:p-10 rounded-xl shadow-lg">
+                    <p class="text-lg text-gray-700 mb-6 leading-relaxed">
+                        Salah satu program unggulan SMPN 1 Tirto saat ini adalah sedang mempertahankan predikat adiwiyata tingkat provinsi.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Prestasi Akademik & Non-Akademik -->
+        <section id="prestasi" class="py-16 md:py-24 px-6">
+            <div class="container mx-auto">
+                <h2 class="text-3xl font-bold text-orange-700 mb-12 text-center">Prestasi</h2>
+                
+                <!-- Prestasi Akademik -->
+                <h3 class="text-2xl font-semibold text-orange-600 mb-8 text-center">Akademik</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                    <!-- Contoh Prestasi 1 -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg text-center border-t-4 border-orange-500 transition-transform transform hover:scale-105">
+                        <h3 class="text-xl font-semibold text-orange-800 mb-3">Juara 1 OSN Matematika</h3>
+                        <p class="text-gray-600">Tingkat Provinsi Jawa Tengah<br>Tahun 2024</p>
+                    </div>
+                    <!-- Contoh Prestasi 2 -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg text-center border-t-4 border-orange-500 transition-transform transform hover:scale-105">
+                        <h3 class="text-xl font-semibold text-orange-800 mb-3">Finalis Cerdas Cermat</h3>
+                        <p class="text-gray-600">Tingkat Provinsi<br>Tahun 2024</p>
+                    </div>
+                    <!-- Contoh Prestasi 3 -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg text-center border-t-4 border-orange-500 transition-transform transform hover:scale-105">
+                        <h3 class="text-xl font-semibold text-orange-800 mb-3">Juara 2 Menulis Aksara Jawa</h3>
+                        <p class="text-gray-600">Tingkat Kabupaten Pekalongan<br>Tahun 2024</p>
+                    </div>
+                </div>
+
+                <!-- Prestasi Non-Akademik -->
+                <h3 class="text-2xl font-semibold text-orange-600 mb-8 text-center">Non-Akademik</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Prestasi Basket Putri -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg text-center border-t-4 border-orange-500 transition-transform transform hover:scale-105">
+                        <h3 class="text-xl font-semibold text-orange-800 mb-3">Juara 1 Bola Basket Putri</h3>
+                        <p class="text-gray-600">Liga Bola Basket<br>Kabupaten Pekalongan</p>
+                    </div>
+                    <!-- Prestasi Basket Putra -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg text-center border-t-4 border-orange-500 transition-transform transform hover:scale-105">
+                        <h3 class="text-xl font-semibold text-orange-800 mb-3">Juara 3 Bola Basket Putra</h3>
+                        <p class="text-gray-600">Liga Bola Basket<br>Kabupaten Pekalongan</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ekstrakurikuler -->
+        <section id="ekstra" class="py-16 md:py-24 px-6 bg-orange-100">
+    <div class="container mx-auto">
+        <h2 class="text-3xl font-bold text-orange-700 mb-12 text-center">Ekstrakurikuler</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            
+            <div class="bg-white p-4 rounded-lg shadow-lg text-center border-b-4 border-orange-500">
+                <img src="pramuka.png" alt="Foto Kegiatan Pramuka" class="w-full h-auto object-cover rounded mb-3">
+                <h4 class="text-xl font-semibold text-orange-800">Pramuka</h4>
+                <p class="text-sm text-gray-600 mt-2">Membentuk karakter disiplin, mandiri, dan cinta alam.</p>
+            </div>
+            
+            <div class="bg-white p-4 rounded-lg shadow-lg text-center border-b-4 border-orange-500">
+                <img src="basket.png" alt="Foto Kegiatan Basket" class="w-full h-auto object-cover rounded mb-3">
+                <h4 class="text-xl font-semibold text-orange-800">Basket</h4>
+                <p class="text-sm text-gray-600 mt-2">Melatih kerjasama tim, kecepatan, dan ketangkasan bermain.</p>
+            </div>
+            
+            <div class="bg-white p-4 rounded-lg shadow-lg text-center border-b-4 border-orange-500">
+                <img src="sepak bola.png" alt="Foto Kegiatan Sepak Bola" class="w-full h-auto object-cover rounded mb-3">
+                <h4 class="text-xl font-semibold text-orange-800">Sepak Bola</h4>
+                <p class="text-sm text-gray-600 mt-2">Mengasah keterampilan mengolah bola dan strategi lapangan.</p>
+            </div>
+           
+           
+            <div class="bg-white p-4 rounded-lg shadow-lg text-center border-b-4 border-orange-500">
+                <img src="pmr.png" alt="Foto Kegiatan PMR" class="w-full h-auto object-cover rounded mb-3">
+                <h4 class="text-xl font-semibold text-orange-800">PMR</h4>
+                <p class="text-sm text-gray-600 mt-2">Pelatihan pertolongan pertama dan jiwa sosial kemanusiaan.</p>
+            </div>
+            
+            <div class="bg-white p-4 rounded-lg shadow-lg text-center border-b-4 border-orange-500">
+                <img src="seni tari.png" alt="Foto Kegiatan Seni Tari" class="w-full h-auto object-cover rounded mb-3">
+                <h4 class="text-xl font-semibold text-orange-800">Seni Tari</h4>
+                <p class="text-sm text-gray-600 mt-2">Mengekspresikan diri melalui keindahan gerakan tari tradisional dan modern.</p>
+            </div>
+            
+            <div class="bg-white p-4 rounded-lg shadow-lg text-center border-b-4 border-orange-500">
+                <img src="hadroh.png" alt="Foto Kegiatan Hadroh" class="w-full h-auto object-cover rounded mb-3">
+                <h4 class="text-xl font-semibold text-orange-800">Hadroh</h4>
+                <p class="text-sm text-gray-600 mt-2">Melestarikan seni musik Islam dan melatih kekompakan vokal.</p>
+            </div>
+            
+            <div class="bg-white p-4 rounded-lg shadow-lg text-center border-b-4 border-orange-500">
+                <img src="silat.png" alt="Foto Kegiatan Silat" class="w-full h-auto object-cover rounded mb-3">
+                <h4 class="text-xl font-semibold text-orange-800">Silat</h4>
+                <p class="text-sm text-gray-600 mt-2">Mempelajari beladiri tradisional dan meningkatkan kebugaran fisik.</p>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+        <!-- Kegiatan Sekolah -->
+        <section id="kegiatan" class="py-16 md:py-24 px-6">
+            <div class="container mx-auto max-w-5xl">
+                <h2 class="text-3xl font-bold text-orange-700 mb-12 text-center">Kegiatan Sekolah</h2>
+                <div class="bg-white p-8 md:p-10 rounded-xl shadow-lg space-y-8">
+                    
+                    <!-- Kegiatan Sehari-hari -->
+                    <div>
+                        <h3 class="text-2xl font-semibold text-orange-600 mb-4">Kegiatan Sehari-hari</h3>
+                        <ul class="list-disc list-inside text-gray-700 space-y-2 text-lg">
+                            <li><strong>Senin:</strong> Upacara bendera.</li>
+                            <li><strong>Selasa–Kamis:</strong> Pembiasaan pagi (membaca Asmaul-Husna, Sholawat Nariyah, menyanyikan lagu nasional, literasi, dan pemilahan sampah sbg program pendukung Adiwiyata).</li>
+                            <li><strong>Jum’at:</strong> Kegiatan kokurikuler diawali dgn pembiasaan pagi, senam Anak Indonesia Hebat, kemudian kegiatan kokurikuler sampai jam pulang.</li>
+                            <li><strong>Sabtu:</strong> Senam Anak Indonesia Hebat (sampai jam 08.00) dilanjutkan KBM sampai jam 11.30.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Kegiatan Tahunan -->
+                    <div>
+                        <h3 class="text-2xl font-semibold text-orange-600 mb-4">Kegiatan Tahunan</h3>
+                        <ul class="list-disc list-inside text-gray-700 space-y-2 text-lg">
+                            <li><strong>Awal Semester:</strong> MPLS (Masa Pengenalan Lingkungan Sekolah) khusus siswa baru.</li>
+                            <li><strong>Agustus:</strong> Perayaan Hari Kemerdekaan (upacara dan lomba antar kelas).</li>
+                            <li><strong>September:</strong> HAORNAS (lomba tradisional seperti gobak sodor) dan Pemilihan Ketua OSIS.</li>
+                            <li><strong>Oktober:</strong> Kegiatan Bulan Bahasa (lomba antar kelas) dan Peringatan Hari Santri.</li>
+                            <li><strong>November:</strong> LDK (Latihan Dasar Kepemimpinan) bagi pengurus OSIS baru.</li>
+                            <li><strong>Desember:</strong> Outing class untuk kelas 8 dan Peringatan Hari Ulang Tahun Sekolah.</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Pendaftaran -->
+        <section id="pendaftaran" class="py-16 md:py-24 px-6 text-center bg-orange-500 text-white">
+            <div class="container mx-auto max-w-3xl">
+                <h2 class="text-3xl font-bold mb-6">Pendaftaran Siswa Baru (PPDB)</h2>
+                <p class="text-lg text-orange-50 mb-8">
+                    Penerimaan Peserta Didik Baru SMPN 1 TIRTO akan segera dibuka. Dapatkan informasi terbaru mengenai jadwal, alur, dan persyaratan pendaftaran melalui tautan di bawah ini.
+                </p>
+                <a href="#" class="bg-white text-orange-600 px-8 py-3 rounded-full font-bold text-lg shadow-lg hover:bg-orange-50 hover:text-orange-700 transition duration-300 transform hover:scale-105">
+                    Info PPDB 2025/2026
+                </a>
+            </div>
+        </section>
+
+        <!-- Kontak Sekolah -->
+        <section id="kontak" class="py-16 md:py-24 px-6 bg-orange-100">
+            <div class="container mx-auto max-w-4xl text-center">
+                <h2 class="text-3xl font-bold text-orange-700 mb-8">Kontak Sekolah</h2>
+                <div class="bg-white p-8 rounded-xl shadow-lg text-left grid md:grid-cols-2 gap-8">
+                    <!-- Info Kontak -->
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="font-semibold text-orange-600">Alamat:</h4>
+                            <p class="text-gray-700">Jl. Raya Pacar Gg. Abdurrahman No. 4184 Pacar barat, Kec. Tirto, Kabupaten Pekalongan, Jawa Tengah 51151</p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-orange-600">Telepon:</h4>
+                            <p class="text-gray-700">(0285) 429497</p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-orange-600">Email:</h4>
+                            <p class="text-gray-700">smp1tirto@yahoo.co.id</p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-orange-600">Jam Kerja Guru:</h4>
+                            <p class="text-gray-700">Senin–Kamis: 07.00–14.00</p>
+                            <p class="text-gray-700">Jum'at: 07.00–11.00</p>
+                            <p class="text-gray-700">Sabtu: 07.00–12.30</p>
+                        </div>
+                    </div>
+                    <!-- Peta (Placeholder) -->
+						<div>
+    <h4 class="font-semibold text-orange-600 mb-2 text-center md:text-left">Lokasi Kami:</h4>
+    <div class="h-[450px] rounded-lg overflow-hidden shadow-md"> 
+        <iframe
+            src="https://maps.google.com/maps?q=-6.894146231689819,109.63577405143343&z=15&output=embed"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+</div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-orange-800 text-orange-100 p-10 text-center">
+    <div class="container mx-auto">
+        <p class="text-lg md:text-xl font-semibold italic mb-4">
+            “Menjadi sekolah unggul berdasarkan imtaq dan iptek serta berbudaya lingkungan”
+        </p>
+        <p class="text-sm md:text-base mt-2">
+            SMP N 1 Tirto | TKJ SMK Maárif NU Tirto
+        </p>
+    </div>
+	</footer>
+
+</body>
+</html>
